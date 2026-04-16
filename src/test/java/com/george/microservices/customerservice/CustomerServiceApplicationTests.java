@@ -1,4 +1,4 @@
-package com.george.microservices.customer_service;
+package com.george.microservices.customerservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

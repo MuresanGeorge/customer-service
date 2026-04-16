@@ -1,4 +1,4 @@
-package com.george.microservices.customer_service;
+package com.george.microservices.customerservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
